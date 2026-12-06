@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/justin7497/talktalk-bot-releases/releases/download/v1.0.3/talktalk-bot.apk",
-  "releaseNotes": "Firebase 원격 제어 추가 — 앱을 열지 않아도 실행·일시정지·중지·매장 목록/멘트 교체를 원격으로 할 수 있습니다",
-  "sha256": "7fe77fda7d17b643bba62065ea1e0faa4ddea05ba3b077a79461ef38a46d4abc"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/justin7497/talktalk-bot-releases/releases/download/v1.0.4/talktalk-bot.apk",
+  "releaseNotes": "테스트 목록 분리 — 로또king을 영업 목록에서 테스트 목록으로 자동 이관, [매장 목록] 영업/테스트 탭, 안전 테스트는 테스트 목록만 실행",
+  "sha256": "d7d3c0e10313762eaa2d4ad4dfe98bbbff7a03fdc3505fd2fe70d8a5b63d002a"
 }
